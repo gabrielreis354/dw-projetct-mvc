@@ -4,7 +4,7 @@ import CONSTANTS from '../../bootstrap/config.js';
 
 export default async function DeleteFileController(request, response) {
     try {
-        const { name } = request.body;
+        const { name } = request.params;
         const filePath = path.join(CONSTANTS.DIR, 'storage', name);
         await fs.unlink(filePath);
         return response.send('Arquivo deletado com sucesso');

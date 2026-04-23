@@ -14,7 +14,7 @@ router.get("/arquivo", GetFileController);
 
 router.post('/files', CreateFileController);
 
-router.delete('/files', DeleteFileController);
+router.delete('/files/:name', DeleteFileController);
 
 // Rota para listar arquivos na pasta 'public'
 router.get('/', ListFilesController);
