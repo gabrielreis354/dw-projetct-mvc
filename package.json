@@ -2,7 +2,7 @@
   "name": "unifaat-desenvolvimento-web",
   "version": "1.0.0",
   "scripts": {
-    "start": "node _web.js",
+    "start": "nodemon _web.js",
     "dev": "./node_modules/.bin/nodemon _web.js"
   },
   "type": "module",
